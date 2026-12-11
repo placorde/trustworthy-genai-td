@@ -1,0 +1,7 @@
+configuration,questions,correct,abstentions,errors,calls_incl_retries,input_tokens,output_tokens,api_equivalent_usd,coverage_priced_calls/total_calls,known_priced_subtotal_usd,equivalent_per_question_usd,real_spend_usd,known_openrouter_spend_subtotal_usd,note
+"Cheapest priced single model, family L1 (gpt-oss-20b, F1+F3)",10,10,0,0,11,6384,1255,0.000855,11/11,,0.000086,N/A,,Cheapest model with a documented price that is correct on the whole L1 family (10/10)
+"Cheapest single model by cash, family L1 (Cohere free, F1+F3)",10,10,0,0,10,5574,762,N/A,0/10,0.000000,N/A,0.000000 (OpenRouter native cost),,"Correct on the whole L1 family (10/10); no matching paid route, so no API equivalent"
+"Best single model, 20 questions (gpt-oss-120b)",20,19,0,1,20,12814,4655,0.004715,20/20,,0.000236,N/A,,Highest TD1 score (19/20)
+"2-of-3 quorum (gpt-oss-120b, Cohere, Qwen), k=2",20,16,4,0,64,36606,9952,N/A,44/64,0.025954,N/A,N/A,0.000000,Fixed panel of the TD2 vote table
+"3-of-5 quorum (all five models), k=3",20,15,5,0,106,61278,18431,N/A,66/106,0.028423,N/A,N/A,0.000000,Every model queried on every question
+"Routing rule TD2, dashboard stakes (no extra check)",20,19,1,0,33,19532,7954,N/A,17/33,0.003979,N/A,N/A,0.000000,"L1: Cohere alone; L2: gpt-oss-120b alone; L3: 2-of-3 panel (20b, 120b, Dots)"
