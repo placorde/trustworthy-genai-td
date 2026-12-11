@@ -1,6 +1,6 @@
 # Project status --- DIA3-G5
 
-Updated 18 November 2026, pack `2026-10-18-students-1`. Since TD2 the repository is grouped by session:
+Updated 11 December 2026, pack `2026-10-18-students-1`. Since TD2 the repository is grouped by session:
 TD1 files in [`td1/`](td1/README.md), TD2 files in [`td2/`](td2/README.md); `kit-td1/` stays at the root.
 
 **How the mark works.** Sub-group mark = the nine session outcomes (R1-R3, Q1-Q3, C1-C3, each 0/1/2) out of
@@ -55,12 +55,19 @@ Open points from the cross-reviews (not blocking): C17 missing from pair A's "Ch
 analysed, version numbers on the voting policy and the routing rule, the L3 panel relies on one provider
 (Groq). Branch `td2-benchmarking-A` must not be merged: its content is already in `master`.
 
-## TD3 --- 11 December --- quantify and decide (to do; hand-in by Sunday 13 December)
+## TD3 --- 11 December --- quantify and decide (done; hand-in by Sunday 13 December)
 
-| Step | To do | Marked by |
+All files in [`td3/`](td3/README.md); rebuild with `python td3/build_td3.py` from the root. Report:
+[`td3/reports/td3.md`](td3/reports/td3.md).
+
+| Step | Result | Files |
 |---|---|---|
-| 1. Configuration table | Cheapest single model per family, best single model, 2-of-3 quorum, 3-of-5 quorum, our routing rule: calls, tokens, API-equivalent cost (tokens x dated price, `methode-cout-en.md`) and real spend in two separate columns; N/A with coverage when a price is missing (Cohere, Dots) | C1 |
-| 2. Decision | Name a use case, the cost of an error in it, the configuration chosen and its cost per question | C2 |
-| 3. Three slides | Models compared; quorum and wrong consensus; recommended configuration and written limits; shown on screen at the table, every figure traced back to a line | C3 |
-| Quiz | Individual, 17:45-18:00 | 30 % (with TD1, TD2) |
-| Hand-in | Complete repository, `reports/td3.md`; Moodle entry with the TD3 commit | --- |
+| 1. Configuration table (pair A) | six lines at the prices of 2026-12-02, two cost columns, coverage, one call by hand | `configuration-comparison.csv`, `cost-detail.csv`, `build_td3.py` |
+| 2. Decision (pair B) | figure shown to the customer, 200 USD per error, 2 USD per abstention; quorum of the day 2-of-3 recommended; three slides | `decision.md`, `slides.md` |
+| 3. Analysis (pair C) | tipping points (E = 0.0018 USD, x = 9.9998 USD per question), Wilson 0 % to 16.1 %, limits; independent script | `analysis.md`, `analysis.py` |
+| 4. Cross-review | A → B, B → C, C → A | `review-A.md`, `review-B.md`, `review-C.md` |
+| 5. Modified case | gpt-oss-120b withdrawn: quorum of the day 15 / 0 / 5, still recommended, +0.50 USD per question | `modified-case.md`, `configuration-comparison-modified.csv` |
+| 6. Slide 3 sources | each figure of slide 3 and its evidence | `slide3-sources.md` |
+
+**Still open before Sunday 13 December 23:59:** contributions of pairs B and C and oral feedback in
+`td3/reports/td3.md`; AI prompts of TD3 declared; Moodle entry with the final TD3 commit.
