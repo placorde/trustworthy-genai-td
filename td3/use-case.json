@@ -2,5 +2,5 @@
  "use_case": "figure shown to the customer",
  "error_usd": 200,
  "abstention_usd": 2,
- "origin": "PROVISIONAL, pair C: Lecture 3 slide 33 example values (200 USD per error, 2 USD per abstention), to be replaced by the use case and costs of td3/decision.md (pair B)"
+ "origin": "td3/decision.md (pair B): assumptions of the sub-group taken from Lecture 3 slide 33, not costs given by a business owner"
 }

@@ -11,9 +11,8 @@ which writes [`analysis-figures.md`](analysis-figures.md). It reads `td1/traces-
 `td3/day-prices.csv`, `td1/reference-td1.csv`, calls `vote_k_sur_n` of `kit-td1/skeleton-multi-llm-en.py`, and takes
 the use case and its two costs from [`use-case.json`](use-case.json).
 
-> **Provisional until pair B's decision.** `use-case.json` holds the Lecture 3 example costs (figure shown to the
-> customer, 200 USD per error, 2 USD per abstention). When `td3/decision.md` fixes the use case and its costs,
-> they are written into `use-case.json` and the command above is run again: every figure below follows.
+> The use case and its costs are those of [`decision.md`](decision.md) (pair B): figure shown to the customer,
+> 200 USD per error, 2 USD per abstention, assumptions taken from Lecture 3 slide 33.
 
 ## 1. Formulas (written before the figures)
 
@@ -101,4 +100,4 @@ question.
    are N/A with a known subtotal only; the prices are those of 02/12/2026 and change (two of them changed since
    05/10/2026). Real spend is 0 only on the free plans used, never added to the API equivalent.
 6. One sample per question at temperature 0: run-to-run variation was not measured. The costs of an error and of
-   an abstention are business inputs (provisional here, see the note at the top), not measurements.
+   an abstention are business inputs (assumptions of `decision.md`), not measurements.

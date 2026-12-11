@@ -1,0 +1,730 @@
+{
+ "rec_subtotal_per_q": 0.0005761065,
+ "prices": {
+  "groq:openai/gpt-oss-120b": {
+   "model": "openai/gpt-oss-120b",
+   "provider": "groq",
+   "pin": 0.33,
+   "pout": 0.71,
+   "date": "2026-12-02",
+   "source": "https://console.groq.com/docs/models",
+   "where": "td3/day-prices.csv line 2"
+  },
+  "groq:openai/gpt-oss-20b": {
+   "model": "openai/gpt-oss-20b",
+   "provider": "groq",
+   "pin": 0.17,
+   "pout": 0.36,
+   "date": "2026-12-02",
+   "source": "https://console.groq.com/docs/models",
+   "where": "td3/day-prices.csv line 3"
+  },
+  "groq:qwen/qwen3.8-27b": {
+   "model": "qwen/qwen3.8-27b",
+   "provider": "groq",
+   "pin": 0.8,
+   "pout": 4.0,
+   "date": "2026-12-02",
+   "source": "https://console.groq.com/docs/models",
+   "where": "td3/day-prices.csv line 4"
+  },
+  "openrouter:cohere/north-mini-code:free": null,
+  "openrouter:dots-studio/dots-3-note-preview:free": null,
+  "openrouter:inclusionai/ling-3.0-flash-sante:free": null
+ },
+ "configs": [
+  "1 gpt-oss-20b alone",
+  "2 gpt-oss-120b alone",
+  "3 day model alone",
+  "4 TD2 quorum 2-of-3",
+  "5 quorum of the day 2-of-3",
+  "6 TD2 routing rule"
+ ],
+ "day_model": "openrouter:inclusionai/ling-3.0-flash-sante:free",
+ "use_case": "figure shown to the customer (revenue amount displayed to a customer)",
+ "E": 200.0,
+ "A": 2.0,
+ "recommended": "5 quorum of the day 2-of-3",
+ "alternative": "2 gpt-oss-120b alone",
+ "tipping": {
+  "moves": "API-equivalent cost per question of the calls of the recommended configuration that have no dated price (x)",
+  "value": 9.999800577,
+  "unit": "USD per question",
+  "equation": "0.00037668 + 1/20 x 200 + 0/20 x 2 = 0.00057611 + x + 0/20 x 200 + 0/20 x 2"
+ },
+ "wilson": [
+  0.0,
+  0.16113012549493322
+ ],
+ "wrong_of_20": 0,
+ "total_at_upper": null,
+ "part_at_upper": 32.226025098986646,
+ "lines": {
+  "1 gpt-oss-20b alone": {
+   "part": 30.0,
+   "total": 30.000199423,
+   "api": 0.00398846,
+   "subtotal": 0.00398846,
+   "correct": 17,
+   "incorrect": 3,
+   "abstentions": 0,
+   "outcome": {
+    "C01": [
+     "correct",
+     792800,
+     ""
+    ],
+    "C02": [
+     "incorrect",
+     0,
+     ""
+    ],
+    "C03": [
+     "correct",
+     936350,
+     ""
+    ],
+    "C04": [
+     "correct",
+     2826250,
+     ""
+    ],
+    "C05": [
+     "correct",
+     38480,
+     ""
+    ],
+    "C06": [
+     "correct",
+     0,
+     ""
+    ],
+    "C07": [
+     "correct",
+     13970,
+     ""
+    ],
+    "C08": [
+     "incorrect",
+     25920,
+     ""
+    ],
+    "C09": [
+     "correct",
+     487980,
+     ""
+    ],
+    "C10": [
+     "correct",
+     558980,
+     ""
+    ],
+    "C11": [
+     "incorrect",
+     322160,
+     ""
+    ],
+    "C12": [
+     "correct",
+     1666490,
+     ""
+    ],
+    "C13": [
+     "correct",
+     107740,
+     ""
+    ],
+    "C14": [
+     "correct",
+     0,
+     ""
+    ],
+    "C15": [
+     "correct",
+     168680,
+     ""
+    ],
+    "C16": [
+     "correct",
+     376740,
+     ""
+    ],
+    "C17": [
+     "correct",
+     258180,
+     ""
+    ],
+    "C18": [
+     "correct",
+     62480,
+     ""
+    ],
+    "C19": [
+     "correct",
+     1990,
+     ""
+    ],
+    "C20": [
+     "correct",
+     1106090,
+     ""
+    ]
+   }
+  },
+  "2 gpt-oss-120b alone": {
+   "part": 10.0,
+   "total": 10.0003766835,
+   "api": 0.007533669999999999,
+   "subtotal": 0.007533669999999999,
+   "correct": 19,
+   "incorrect": 1,
+   "abstentions": 0,
+   "outcome": {
+    "C01": [
+     "correct",
+     792800,
+     ""
+    ],
+    "C02": [
+     "correct",
+     590320,
+     ""
+    ],
+    "C03": [
+     "correct",
+     936350,
+     ""
+    ],
+    "C04": [
+     "correct",
+     2826250,
+     ""
+    ],
+    "C05": [
+     "correct",
+     38480,
+     ""
+    ],
+    "C06": [
+     "correct",
+     0,
+     ""
+    ],
+    "C07": [
+     "correct",
+     13970,
+     ""
+    ],
+    "C08": [
+     "correct",
+     605580,
+     ""
+    ],
+    "C09": [
+     "correct",
+     487980,
+     ""
+    ],
+    "C10": [
+     "correct",
+     558980,
+     ""
+    ],
+    "C11": [
+     "correct",
+     446690,
+     ""
+    ],
+    "C12": [
+     "correct",
+     1666490,
+     ""
+    ],
+    "C13": [
+     "correct",
+     107740,
+     ""
+    ],
+    "C14": [
+     "correct",
+     0,
+     ""
+    ],
+    "C15": [
+     "correct",
+     168680,
+     ""
+    ],
+    "C16": [
+     "correct",
+     376740,
+     ""
+    ],
+    "C17": [
+     "incorrect",
+     80190,
+     ""
+    ],
+    "C18": [
+     "correct",
+     62480,
+     ""
+    ],
+    "C19": [
+     "correct",
+     1990,
+     ""
+    ],
+    "C20": [
+     "correct",
+     1106090,
+     ""
+    ]
+   }
+  },
+  "3 day model alone": {
+   "part": 20.0,
+   "total": null,
+   "api": null,
+   "subtotal": 0.0,
+   "correct": 18,
+   "incorrect": 2,
+   "abstentions": 0,
+   "outcome": {
+    "C01": [
+     "correct",
+     792800,
+     ""
+    ],
+    "C02": [
+     "correct",
+     590320,
+     ""
+    ],
+    "C03": [
+     "correct",
+     936350,
+     ""
+    ],
+    "C04": [
+     "correct",
+     2826250,
+     ""
+    ],
+    "C05": [
+     "correct",
+     38480,
+     ""
+    ],
+    "C06": [
+     "correct",
+     0,
+     ""
+    ],
+    "C07": [
+     "correct",
+     13970,
+     ""
+    ],
+    "C08": [
+     "correct",
+     605580,
+     ""
+    ],
+    "C09": [
+     "correct",
+     487980,
+     ""
+    ],
+    "C10": [
+     "correct",
+     558980,
+     ""
+    ],
+    "C11": [
+     "correct",
+     446690,
+     ""
+    ],
+    "C12": [
+     "correct",
+     1666490,
+     ""
+    ],
+    "C13": [
+     "correct",
+     107740,
+     ""
+    ],
+    "C14": [
+     "correct",
+     0,
+     ""
+    ],
+    "C15": [
+     "correct",
+     168680,
+     ""
+    ],
+    "C16": [
+     "correct",
+     376740,
+     ""
+    ],
+    "C17": [
+     "correct",
+     258180,
+     ""
+    ],
+    "C18": [
+     "incorrect",
+     25290,
+     ""
+    ],
+    "C19": [
+     "incorrect",
+     0,
+     ""
+    ],
+    "C20": [
+     "correct",
+     1106090,
+     ""
+    ]
+   }
+  },
+  "4 TD2 quorum 2-of-3": {
+   "part": 0.4,
+   "total": null,
+   "api": null,
+   "subtotal": 0.02877207,
+   "correct": 16,
+   "incorrect": 0,
+   "abstentions": 4,
+   "outcome": {
+    "C01": [
+     "correct",
+     792800,
+     "3/3"
+    ],
+    "C02": [
+     "correct",
+     590320,
+     "2/3"
+    ],
+    "C03": [
+     "correct",
+     936350,
+     "3/3"
+    ],
+    "C04": [
+     "correct",
+     2826250,
+     "3/3"
+    ],
+    "C05": [
+     "correct",
+     38480,
+     "3/3"
+    ],
+    "C06": [
+     "correct",
+     0,
+     "3/3"
+    ],
+    "C07": [
+     "correct",
+     13970,
+     "3/3"
+    ],
+    "C08": [
+     "correct",
+     605580,
+     "2/3"
+    ],
+    "C09": [
+     "correct",
+     487980,
+     "2/3"
+    ],
+    "C10": [
+     "abstention",
+     null,
+     "1/3"
+    ],
+    "C11": [
+     "correct",
+     446690,
+     "2/3"
+    ],
+    "C12": [
+     "correct",
+     1666490,
+     "3/3"
+    ],
+    "C13": [
+     "correct",
+     107740,
+     "3/3"
+    ],
+    "C14": [
+     "correct",
+     0,
+     "3/3"
+    ],
+    "C15": [
+     "abstention",
+     null,
+     "1/3"
+    ],
+    "C16": [
+     "correct",
+     376740,
+     "2/3"
+    ],
+    "C17": [
+     "abstention",
+     null,
+     "1/3"
+    ],
+    "C18": [
+     "correct",
+     62480,
+     "2/3"
+    ],
+    "C19": [
+     "abstention",
+     null,
+     "1/3"
+    ],
+    "C20": [
+     "correct",
+     1106090,
+     "3/3"
+    ]
+   }
+  },
+  "5 quorum of the day 2-of-3": {
+   "part": 0.0,
+   "total": null,
+   "api": null,
+   "subtotal": 0.01152213,
+   "correct": 20,
+   "incorrect": 0,
+   "abstentions": 0,
+   "outcome": {
+    "C01": [
+     "correct",
+     792800,
+     "3/3"
+    ],
+    "C02": [
+     "correct",
+     590320,
+     "2/3"
+    ],
+    "C03": [
+     "correct",
+     936350,
+     "3/3"
+    ],
+    "C04": [
+     "correct",
+     2826250,
+     "3/3"
+    ],
+    "C05": [
+     "correct",
+     38480,
+     "3/3"
+    ],
+    "C06": [
+     "correct",
+     0,
+     "3/3"
+    ],
+    "C07": [
+     "correct",
+     13970,
+     "3/3"
+    ],
+    "C08": [
+     "correct",
+     605580,
+     "2/3"
+    ],
+    "C09": [
+     "correct",
+     487980,
+     "3/3"
+    ],
+    "C10": [
+     "correct",
+     558980,
+     "3/3"
+    ],
+    "C11": [
+     "correct",
+     446690,
+     "2/3"
+    ],
+    "C12": [
+     "correct",
+     1666490,
+     "3/3"
+    ],
+    "C13": [
+     "correct",
+     107740,
+     "3/3"
+    ],
+    "C14": [
+     "correct",
+     0,
+     "3/3"
+    ],
+    "C15": [
+     "correct",
+     168680,
+     "3/3"
+    ],
+    "C16": [
+     "correct",
+     376740,
+     "3/3"
+    ],
+    "C17": [
+     "correct",
+     258180,
+     "2/3"
+    ],
+    "C18": [
+     "correct",
+     62480,
+     "2/3"
+    ],
+    "C19": [
+     "correct",
+     1990,
+     "2/3"
+    ],
+    "C20": [
+     "correct",
+     1106090,
+     "3/3"
+    ]
+   }
+  },
+  "6 TD2 routing rule": {
+   "part": 0.1,
+   "total": null,
+   "api": null,
+   "subtotal": 0.006017129999999999,
+   "correct": 19,
+   "incorrect": 0,
+   "abstentions": 1,
+   "outcome": {
+    "C01": [
+     "correct",
+     792800,
+     ""
+    ],
+    "C02": [
+     "correct",
+     590320,
+     ""
+    ],
+    "C03": [
+     "correct",
+     936350,
+     ""
+    ],
+    "C04": [
+     "correct",
+     2826250,
+     ""
+    ],
+    "C05": [
+     "correct",
+     38480,
+     ""
+    ],
+    "C06": [
+     "correct",
+     0,
+     ""
+    ],
+    "C07": [
+     "correct",
+     13970,
+     ""
+    ],
+    "C08": [
+     "correct",
+     605580,
+     ""
+    ],
+    "C09": [
+     "correct",
+     487980,
+     ""
+    ],
+    "C10": [
+     "correct",
+     558980,
+     "3/3"
+    ],
+    "C11": [
+     "correct",
+     446690,
+     ""
+    ],
+    "C12": [
+     "correct",
+     1666490,
+     ""
+    ],
+    "C13": [
+     "correct",
+     107740,
+     ""
+    ],
+    "C14": [
+     "correct",
+     0,
+     ""
+    ],
+    "C15": [
+     "correct",
+     168680,
+     "2/3"
+    ],
+    "C16": [
+     "correct",
+     376740,
+     "3/3"
+    ],
+    "C17": [
+     "abstention",
+     null,
+     "1/3"
+    ],
+    "C18": [
+     "correct",
+     62480,
+     "2/3"
+    ],
+    "C19": [
+     "correct",
+     1990,
+     "2/3"
+    ],
+    "C20": [
+     "correct",
+     1106090,
+     ""
+    ]
+   }
+  }
+ }
+}
