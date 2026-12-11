@@ -6,7 +6,6 @@ DIA3-G5. No new network call: everything is computed from `td1/traces-td1.csv`, 
 ## Rebuild (from the repository root, standard library only)
 
     python td3/build_td3.py
-    python td3/write_docs.py
 
 (With uv: `uv run python td3/build_td3.py`.) Modified case of the day: see `td3/modified-case.md` for its command.
 
@@ -16,15 +15,14 @@ DIA3-G5. No new network call: everything is computed from `td1/traces-td1.csv`, 
 |---|---|
 | `day-prices.csv`, `traces-day-model.csv`, `traces-day-model.jsonl`, `modified-case-en.md` | data of the day, as received |
 | `build_td3.py` | computes the configuration table, the outcomes, the decision figures, the tipping point and the interval |
-| `write_docs.py` | writes the Markdown files below from the outputs of `build_td3.py` |
 | `configuration-comparison.csv` | Step 1: six configurations, two cost columns, coverage, right / wrong / no answer |
 | `cost-detail.csv` | one line per call of each configuration: trace file, cell, attempt, tokens, price line, cost |
 | `results.json` | per-question outcome of each configuration, totals, tipping point, interval |
 | `decision.md` | Step 2: use case, costs, total cost per question, recommendation and its check |
-| `analysis.md` | Step 3: tipping point, 95 % interval, limits |
+| `analysis.md`, `analysis.py`, `analysis-figures.md`, `use-case.json` | Step 3 (pair C): tipping points, 95 % interval, limits; `python td3/analysis.py` rebuilds them independently of `build_td3.py` |
 | `slides.md` | the three slides |
 | `review-A.md`, `review-B.md`, `review-C.md` | cross-review of each pair's work |
-| `modified-case.md`, `configuration-comparison-modified.csv` | Step 5 |
+| `modified-case.md`, `configuration-comparison-modified.csv`, `cost-detail-modified.csv`, `results-modified.json` | Step 5 |
 | `slide3-sources.md` | Step 6: each figure of slide 3 and its evidence |
 
 ## One call computed by hand

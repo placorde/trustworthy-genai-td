@@ -1,0 +1,226 @@
+configuration,trace_file,cell_id,attempt,http_status,input_tokens,output_tokens,price_line,input_usd_per_million,output_usd_per_million,cost_usd
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C01,1,200,638,144,td3/day-prices.csv line 3,0.17,0.36,0.00016030
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C02,1,200,632,382,td3/day-prices.csv line 3,0.17,0.36,0.00024496
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C03,1,200,646,125,td3/day-prices.csv line 3,0.17,0.36,0.00015482
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C04,1,200,639,114,td3/day-prices.csv line 3,0.17,0.36,0.00014967
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C05,1,200,638,143,td3/day-prices.csv line 3,0.17,0.36,0.00015994
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C06,1,200,638,143,td3/day-prices.csv line 3,0.17,0.36,0.00015994
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C07,1,200,638,144,td3/day-prices.csv line 3,0.17,0.36,0.00016030
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C08,1,200,632,325,td3/day-prices.csv line 3,0.17,0.36,0.00022444
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C09,1,200,632,543,td3/day-prices.csv line 3,0.17,0.36,0.00030292
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C10,1,200,626,243,td3/day-prices.csv line 3,0.17,0.36,0.00019390
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C11,1,200,632,399,td3/day-prices.csv line 3,0.17,0.36,0.00025108
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C12,1,200,619,92,td3/day-prices.csv line 3,0.17,0.36,0.00013835
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C13,1,200,644,122,td3/day-prices.csv line 3,0.17,0.36,0.00015340
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C14,1,200,646,125,td3/day-prices.csv line 3,0.17,0.36,0.00015482
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C15,1,200,658,305,td3/day-prices.csv line 3,0.17,0.36,0.00022166
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C16,1,200,637,326,td3/day-prices.csv line 3,0.17,0.36,0.00022565
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C17,1,200,666,532,td3/day-prices.csv line 3,0.17,0.36,0.00030474
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C18,1,200,653,304,td3/day-prices.csv line 3,0.17,0.36,0.00022045
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C19,1,429,,,td3/day-prices.csv line 3,0.17,0.36,0.00000000
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C19,2,200,662,414,td3/day-prices.csv line 3,0.17,0.36,0.00026158
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C20,1,429,,,td3/day-prices.csv line 3,0.17,0.36,0.00000000
+1 gpt-oss-20b alone,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C20,2,200,638,103,td3/day-prices.csv line 3,0.17,0.36,0.00014554
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C01,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C02,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C03,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C04,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C05,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C06,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C07,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C08,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C09,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C10,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C11,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C12,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C13,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C14,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C15,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C16,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C17,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C18,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C19,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+2 gpt-oss-120b alone,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C20,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C01,1,200,648,94,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C02,1,200,633,150,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C03,1,200,656,112,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C04,1,200,649,94,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C05,1,200,648,94,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C06,1,200,648,94,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C07,1,200,648,94,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C08,1,200,633,150,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C09,1,200,633,150,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C10,1,200,623,106,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C11,1,200,633,128,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C12,1,200,615,58,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C13,1,200,654,109,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C14,1,200,656,112,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C15,1,200,673,162,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C16,1,200,638,126,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C17,1,200,681,178,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C18,1,200,664,173,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C19,1,200,677,249,no paid route of the exact same model,,,N/A
+3 day model alone,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C20,1,200,648,94,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C01,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C01,1,200,557,75,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C01,1,200,630,95,td3/day-prices.csv line 4,0.8,4.0,0.00088400
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C02,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C02,1,200,551,106,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C02,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C03,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C03,1,200,565,88,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C03,1,200,638,111,td3/day-prices.csv line 4,0.8,4.0,0.00095440
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C04,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C04,1,200,558,75,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C04,1,200,631,95,td3/day-prices.csv line 4,0.8,4.0,0.00088480
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C05,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C05,1,200,557,75,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C05,1,200,630,95,td3/day-prices.csv line 4,0.8,4.0,0.00088400
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C06,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C06,1,200,557,71,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C06,1,429,,,td3/day-prices.csv line 4,0.8,4.0,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C06,2,200,630,95,td3/day-prices.csv line 4,0.8,4.0,0.00088400
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C07,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C07,1,200,557,75,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C07,1,200,630,95,td3/day-prices.csv line 4,0.8,4.0,0.00088400
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C08,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C08,1,200,551,124,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C08,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C09,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C09,1,200,551,217,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C09,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C10,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C10,1,200,545,187,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C10,1,200,605,186,td3/day-prices.csv line 4,0.8,4.0,0.00122800
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C11,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C11,1,200,551,125,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C11,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C12,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C12,1,200,538,53,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C12,1,200,597,57,td3/day-prices.csv line 4,0.8,4.0,0.00070560
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C13,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C13,1,200,563,87,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C13,1,200,636,108,td3/day-prices.csv line 4,0.8,4.0,0.00094080
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C14,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C14,1,200,565,88,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C14,1,200,638,111,td3/day-prices.csv line 4,0.8,4.0,0.00095440
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C15,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C15,1,200,577,214,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C15,1,200,655,233,td3/day-prices.csv line 4,0.8,4.0,0.00145600
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C16,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C16,1,200,556,138,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C16,1,200,620,207,td3/day-prices.csv line 4,0.8,4.0,0.00132400
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C17,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C17,1,200,585,209,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C17,1,200,663,229,td3/day-prices.csv line 4,0.8,4.0,0.00144640
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C18,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C18,1,200,572,229,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C18,1,429,,,td3/day-prices.csv line 4,0.8,4.0,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C18,2,200,646,211,td3/day-prices.csv line 4,0.8,4.0,0.00136080
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C19,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C19,1,200,581,196,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C19,1,429,,,td3/day-prices.csv line 4,0.8,4.0,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C19,2,200,659,251,td3/day-prices.csv line 4,0.8,4.0,0.00153120
+4 TD2 quorum 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C20,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C20,1,200,557,75,no paid route of the exact same model,,,N/A
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C20,1,429,,,td3/day-prices.csv line 4,0.8,4.0,0.00000000
+4 TD2 quorum 2-of-3,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C20,2,200,630,95,td3/day-prices.csv line 4,0.8,4.0,0.00088400
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C01,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C01,1,200,638,144,td3/day-prices.csv line 3,0.17,0.36,0.00016030
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C01,1,200,648,94,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C02,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C02,1,200,632,382,td3/day-prices.csv line 3,0.17,0.36,0.00024496
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C02,1,200,633,150,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C03,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C03,1,200,646,125,td3/day-prices.csv line 3,0.17,0.36,0.00015482
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C03,1,200,656,112,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C04,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C04,1,200,639,114,td3/day-prices.csv line 3,0.17,0.36,0.00014967
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C04,1,200,649,94,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C05,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C05,1,200,638,143,td3/day-prices.csv line 3,0.17,0.36,0.00015994
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C05,1,200,648,94,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C06,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C06,1,200,638,143,td3/day-prices.csv line 3,0.17,0.36,0.00015994
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C06,1,200,648,94,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C07,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C07,1,200,638,144,td3/day-prices.csv line 3,0.17,0.36,0.00016030
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C07,1,200,648,94,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C08,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C08,1,200,632,325,td3/day-prices.csv line 3,0.17,0.36,0.00022444
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C08,1,200,633,150,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C09,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C09,1,200,632,543,td3/day-prices.csv line 3,0.17,0.36,0.00030292
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C09,1,200,633,150,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C10,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C10,1,200,626,243,td3/day-prices.csv line 3,0.17,0.36,0.00019390
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C10,1,200,623,106,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C11,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C11,1,200,632,399,td3/day-prices.csv line 3,0.17,0.36,0.00025108
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C11,1,200,633,128,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C12,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C12,1,200,619,92,td3/day-prices.csv line 3,0.17,0.36,0.00013835
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C12,1,200,615,58,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C13,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C13,1,200,644,122,td3/day-prices.csv line 3,0.17,0.36,0.00015340
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C13,1,200,654,109,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C14,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C14,1,200,646,125,td3/day-prices.csv line 3,0.17,0.36,0.00015482
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C14,1,200,656,112,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C15,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C15,1,200,658,305,td3/day-prices.csv line 3,0.17,0.36,0.00022166
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C15,1,200,673,162,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C16,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C16,1,200,637,326,td3/day-prices.csv line 3,0.17,0.36,0.00022565
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C16,1,200,638,126,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C17,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C17,1,200,666,532,td3/day-prices.csv line 3,0.17,0.36,0.00030474
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C17,1,200,681,178,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C18,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C18,1,200,653,304,td3/day-prices.csv line 3,0.17,0.36,0.00022045
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C18,1,200,664,173,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C19,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C19,1,429,,,td3/day-prices.csv line 3,0.17,0.36,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C19,2,200,662,414,td3/day-prices.csv line 3,0.17,0.36,0.00026158
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C19,1,200,677,249,no paid route of the exact same model,,,N/A
+5 quorum of the day 2-of-3,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C20,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C20,1,429,,,td3/day-prices.csv line 3,0.17,0.36,0.00000000
+5 quorum of the day 2-of-3,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C20,2,200,638,103,td3/day-prices.csv line 3,0.17,0.36,0.00014554
+5 quorum of the day 2-of-3,td3/traces-day-model.csv,openrouter:inclusionai/ling-3.0-flash-sante:free:C20,1,200,648,94,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C01,1,200,557,75,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C02,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C02,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C03,1,200,565,88,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C04,1,200,558,75,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C05,1,200,557,75,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C06,1,200,557,71,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C07,1,200,557,75,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C08,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C08,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C09,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C09,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+6 TD2 routing rule,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C10,1,200,626,243,td3/day-prices.csv line 3,0.17,0.36,0.00019390
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C10,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:dots-studio/dots-3-note-preview:free:C10,1,200,568,194,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C11,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,groq:qwen/qwen3.8-27b:C11,1,200,615,129,td3/day-prices.csv line 4,0.8,4.0,0.00100800
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C12,1,200,538,53,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C13,1,200,563,87,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C14,1,200,565,88,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C15,1,200,658,305,td3/day-prices.csv line 3,0.17,0.36,0.00022166
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C15,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:dots-studio/dots-3-note-preview:free:C15,1,200,618,428,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C16,1,200,637,326,td3/day-prices.csv line 3,0.17,0.36,0.00022565
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C16,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:dots-studio/dots-3-note-preview:free:C16,1,200,583,236,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C17,1,200,666,532,td3/day-prices.csv line 3,0.17,0.36,0.00030474
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C17,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:dots-studio/dots-3-note-preview:free:C17,1,200,626,241,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C18,1,200,653,304,td3/day-prices.csv line 3,0.17,0.36,0.00022045
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C18,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:dots-studio/dots-3-note-preview:free:C18,1,200,609,234,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C19,1,429,,,td3/day-prices.csv line 3,0.17,0.36,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,groq:openai/gpt-oss-20b:C19,2,200,662,414,td3/day-prices.csv line 3,0.17,0.36,0.00026158
+6 TD2 routing rule,td3/modified-case-en.md (refused call),groq:openai/gpt-oss-120b:C19,1,404,,,td3/day-prices.csv line 2,0.33,0.71,0.00000000
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:dots-studio/dots-3-note-preview:free:C19,1,200,622,260,no paid route of the exact same model,,,N/A
+6 TD2 routing rule,td1/traces-td1.csv,openrouter:cohere/north-mini-code:free:C20,1,200,557,75,no paid route of the exact same model,,,N/A

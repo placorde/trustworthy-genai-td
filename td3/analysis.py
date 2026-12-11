@@ -3,11 +3,11 @@
 
 Run from the repository root (offline, no key, standard library only):
     python td3/analysis.py            # data of the day
-    python td3/analysis.py --withdraw groq:openai/gpt-oss-120b    # modified case of the day
+    (modified case of the day: python td3/build_td3.py --withdrawn groq:openai/gpt-oss-120b --tag modified)
 
 Recomputes the six configurations from the traces (td1/traces-td1.csv, td3/traces-day-model.csv) and the prices of
 the day (td3/day-prices.csv), with vote_k_sur_n of kit-td1/skeleton-multi-llm-en.py, then writes
-td3/analysis-figures.md (or td3/analysis-figures-modified.md). The use case and its two costs are read from
+td3/analysis-figures.md. The use case and its two costs are read from
 td3/use-case.json.
 """
 import argparse
