@@ -25,9 +25,9 @@ Last attempt of each model. Day model lines are replayed (`td3/traces-day-model.
 | C19 (L3) | ok | ok | X | X | X | X |
 | **Right answers** | **19 of 20** | **17 of 20** | **15 of 20** | **11 of 20** | **13 of 20** | **18 of 20** |
 
-**Cause of the failures.** All six models are right on the ten period and product questions. Every failure of the
-five TD1 models is on an age filter: age at a date, age at the order, or a combination that contains one
-(`td1/five-model-summary-en.csv`). The day model fails on C18 and C19, two combined questions; its SQL was not
+**Cause of the failures.** All six models are right on the ten period and product questions. 24 of the 25 failures
+of the five TD1 models are on the completed-age filter (age at a date, age at the order, or a combination that
+contains one); the 25th is Dots on C17, an invalid SQL (syntax error) with no value (`td1/five-model-summary-en.csv`). The day model fails on C18 and C19, two combined questions; its SQL was not
 analysed (replayed lines). Example C02: gpt-oss-20b
 shifts the birth-date window by 25 years, Cohere writes an impossible condition (`td2/wrong-consensus/case-C02.md`).
 
@@ -89,8 +89,8 @@ x < 0.40086249 USD. Billed at Qwen's prices (an assumption), the day model would
 below both.
 
 **Uncertainty.** 0 wrong of 20 gives a 95 % Wilson interval of **0 % to 16.1 %**. At the upper bound, the errors would
-cost 0.161 x 200 = 32.23 USD per question; gpt-oss-120b alone at its own upper bound (1 of 20: 23.6 %) would cost
-0.236 x 200 = 47.20 USD: the recommendation holds when both are read at their upper bounds.
+cost 0.16113 x 200 = 32.23 USD per question; gpt-oss-120b alone at its own upper bound (1 of 20: 23.6 %) would cost
+0.23614 x 200 = 47.23 USD: the recommendation holds when both are read at their upper bounds.
 
 **What our work does not cover.** The twenty questions are not independent and are not drawn from real traffic; the
 reference values exist only on this test bench; the day model lines are replayed and the model has no paid route; two

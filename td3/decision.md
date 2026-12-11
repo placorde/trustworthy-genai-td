@@ -99,8 +99,8 @@ customers that match the filter, as the delta query did for C02 in `td2/wrong-co
 - The day model lines are replayed, and the day model is served on a free route only, with no paid endpoint: no price,
   no service commitment.
 - 0 wrong of 20 is an observation of this batch; the 95 % Wilson interval of this frequency is 0 % to 16.1 %
-  (`td3/analysis.md`). Read again at the upper bound, the errors of line 5 would cost 0.161 x 200 = 32.23 USD per
-  question; gpt-oss-120b alone read at its own upper bound (1 of 20: 23.6 %) would cost 0.236 x 200 = 47.20 USD per
+  (`td3/analysis.md`). Read again at the upper bound, the errors of line 5 would cost 0.16113 x 200 = 32.23 USD per
+  question; gpt-oss-120b alone read at its own upper bound (1 of 20: 23.6 %) would cost 0.23614 x 200 = 47.23 USD per
   question: the recommendation holds when both lines are read at their upper bounds.
 - The configuration depends on `openai/gpt-oss-120b`; the modified case of the day (`td3/modified-case.md`) shows what
   happens when it is withdrawn.
